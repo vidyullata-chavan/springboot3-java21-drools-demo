@@ -1,0 +1,36 @@
+
+package data.rules
+
+dialect "java"
+
+// baseline rule to validate parsing & build
+rule "HelloViaGET"
+when
+    String( this != null )
+then
+    System.out.println("Rule triggered: HelloViaGET");
+end
+
+dialect "java"
+rule "HelloViaPOST"
+when
+    String( this != null )
+then
+    System.out.println("Rule triggered: HelloViaPOST");
+end
+
+dialect "java"
+rule "HelloNewRule"
+when
+    String( this != null )
+then
+    System.out.println("Rule something: HelloViaPOST");
+end
+
+dialect "java"
+rule "NewRulePost01"
+when
+    String( this != null )
+then
+    System.out.println("Rule triggered: NewRulePost01");
+end
